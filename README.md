@@ -1,47 +1,39 @@
-<p align="center" style="margin: 64px 0 80px;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
-    <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
-  </picture>
-</p>
+[![Avnora Logo](https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg)](https://github.com/avnora/avnora-cli)
 
 ## About AvnoraCLI
 
-> **Note:** This repository contains the core code of the AvnoraCLI toolkit. Start with the [Quick Start](#quick-start) to install and run the global CLI.
+> **Note:** This repository contains the core code of the AvnoraCLI framework. If you want to build an application using AvnoraCLI, visit the main [AvnoraCLI repository](https://github.com/avnora/avnora-cli).
 
-**AvnoraCLI is the command-line toolkit for the Avnora ecosystem.**
+AvnoraCLI is a full-stack command-line framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. AvnoraCLI gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
 
-It gives you one CLI for project scaffolding, environment and security checks, data conversion, Git helpers, package utilities, database commands, CI files, logs, releases, and project diagnostics.
+- [Simple, fast routing engine](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#routing)
+- Expressive [request validation](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#validation)
+- Multiple back-ends for [session](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#sessions) and [cache](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#cache) storage
+- Expressive, intuitive [database ORM](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#models)
+- Database agnostic [schema migrations](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#migrations)
+- [Robust background job processing](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#queues)
+- [Concurrent task management](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#tasks)
+- [Real-time event broadcasting](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#broadcasting)
+- Modern full-stack frontend integration
 
----
+AvnoraCLI is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation gives you a complete toolset required to build any application with which you are tasked.
 
-## Quick Start
+## Learning AvnoraCLI
 
-```sh
-npm link
-avnora help
-```
+AvnoraCLI has extensive and thorough [documentation](https://github.com/avnora/avnora-cli/blob/main/DOCS.md), making it a breeze to get started with the framework. If you're new to AvnoraCLI, start with the [Quick Start](https://github.com/avnora/avnora-cli/blob/main/DOCS.md#quick-start).
 
-## Core Capabilities
+## Contributing
 
-- **Project & Workspace:** `new`, `projects`, `status`, `doctor`, `tree`, `loc`, `todo`, `clean`, `open`, `disk:usage`
-- **Environment & Security:** `env:check`, `env:diff`, `env:get`, `env:set`, `secret:gen`, `uuid`, `pass:gen`, `pass:strength`, `hmac:sign`, `hmac:verify`, `file:checksum`, `ssl:check`
-- **Data & Code:** `json:format`, `json:minify`, `json:validate`, `csv:to-json`, `json:to-csv`, `hash`, `jwt:decode`, `b64:encode`, `b64:decode`, `url:encode`, `url:decode`, `regex:test`, `slug`, `case:convert`, `color:hex2rgb`, `lorem`, `diff:files`
-- **Network & System:** `ports`, `http:ping`, `http:headers`, `bench`, `dns:lookup`, `net:ip`, `sys:info`, `time:now`, `time:parse`, `pkg:scripts`, `pkg:outdated`, `watch`, `serve:static`
-- **Database, CI & Logs:** `db:tables`, `db:schema`, `db:count`, `db:query`, `db:backup`, `ci:github`, `docker:ignore`, `version:bump`, `log:tail`, `log:errors`
-- **Converters & Utilities:** `bytes:format`, `ip:check`, `cron:explain`, `markdown:toc`, `alias:global`
-- **Git, Files & Shell:** `git:summary`, `git:branches`, `git:undo`, `changelog`, `release:tag`, `license`, `init:readme`, `init:gitignore`, `init:editorconfig`, `completions`, `alias`, `history:cmds`, `about`, `help`
-- **Smart Pass-Through:** Inside an AvnoraPHP project, `avnora serve`, `avnora migrate`, `avnora test`, and similar commands forward to `php avnora`.
+We welcome bug reports and feature ideas as [issues](https://github.com/avnora/avnora-cli/issues). This repository doesn't accept pull requests from outside contributors. Instead, once the Avnora team approves an issue, an agent makes the change and opens the pull request.
 
-## Project Structure
+## Code of Conduct
 
-```text
-bin/                   CLI entrypoint
-src/commands/          Command implementations
-src/ui.js              Terminal output helpers
-tests/                 CLI tests
-```
+In order to ensure that the Avnora community is welcoming to all, please review and abide by the [Code of Conduct](https://github.com/avnora/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## Security Vulnerabilities
+
+Please review [our security policy](https://github.com/avnora/avnora-cli/security/policy) on how to report security vulnerabilities.
 
 ## License
 
-MIT ? see [LICENSE](LICENSE).
+AvnoraCLI is open-sourced software licensed under the [MIT license](https://github.com/avnora/avnora-cli/blob/main/LICENSE).
