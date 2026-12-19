@@ -1,0 +1,23 @@
+{
+  "name": "@avnora/cli",
+  "version": "1.0.0",
+  "description": "Global CLI for the AVNORA ecosystem — Engineering What's Next.",
+  "type": "module",
+  "bin": {
+    "avnora": "./bin/avnora.js"
+  },
+  "scripts": {
+    "test": "node --test tests/cli.test.js"
+  },
+  "keywords": [
+    "avnora",
+    "avnoraphp",
+    "avnoracap",
+    "cli",
+    "framework"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
