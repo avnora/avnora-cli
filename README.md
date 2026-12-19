@@ -1,11 +1,11 @@
-<div align="center" style="margin: 48px 0 32px; padding: 48px 0 40px;">
+<div align="center" style="margin: 24px 0 72px; padding: 0 0 40px;">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
     <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
   </picture>
 </div>
 
-# About AvnoraCLI
+<h2>About AvnoraCLI</h2>
 
 > **Note:** This repository contains the core code of the AvnoraCLI toolkit. Start with the [Quick Start](#quick-start) to install and run the global CLI.
 
